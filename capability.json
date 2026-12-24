@@ -2,9 +2,28 @@
   "schemaVersion": "1",
   "name": "@nuxt-layers/rich-text",
   "version": "0.0.0",
-  "classification": "library",
+  "classification": "technical",
+  "status": "target-contract",
   "provides": [
-    { "capability": "RichText", "contractVersion": "1" }
+    {
+      "capability": "RichText",
+      "contractVersion": "1",
+      "interfaces": [
+        "format-definitions",
+        "normalise-rich-text",
+        "validate-field-declaration",
+        "field-validator",
+        "validate-rich-text",
+        "safe-content-tree",
+        "validate-content-tree",
+        "validate-content-node",
+        "discover-rich-text-fields",
+        "validate-link-destination",
+        "rich-text-exchange",
+        "rich-text-errors"
+      ]
+    }
   ],
-  "requires": []
+  "requires": [],
+  "publicExports": ["."]
 }
