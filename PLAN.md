@@ -1,9 +1,12 @@
 # Plan
 
-> **In short:** the format is built and in use. What remains is bringing the repository's toolchain up to the platform's baseline.
+> **Summary:** the format is in use in its earlier form. What remains is building the target contract.
 
 | Work | Status |
 |---|---|
-| Move to the `nuxt-layers` organisation; CI installs pnpm through Corepack | Done |
-| Documents (ADR-0010): `CONTRACT.md`, `RESOURCES.md`, this plan and `capability.json`; external links only in Resources | Done |
-| Toolchain (ADR-0013): Node 26.13.0, pnpm 12.16.1 and Corepack 0.36.0 locally and in CI; `allowBuilds`; the pnpm cache restored in CI; CI installs without a frozen lockfile during development | In review |
+| Public contract, declarations and repository preparation | In review |
+| Test specification under `docs/`, then contract tests for `CONTRACT.md`, its vectors included | Not started |
+| Implement the target contract in `shared/` and rebuild `dist/` | Not started |
+| Align the CI workflow with the shared template | Not started |
+| Agree the open points with consumers (`CONTRACT.md` sections 10 and 11) | Not started |
+| Let `scripts/check_markdown.py` accept default-branch links to project documents (ADR-0010) | Not started |
