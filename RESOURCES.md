@@ -6,26 +6,26 @@
 
 ## Governing architecture
 
-Normative, at `nuxt-layers/architecture` commit `b939d6f8f441caa3dd1a955692a0e3c787e80ec5`.
+Normative, at `nuxt-layers/architecture` commit `e79ec7691fe5b85c41710e80da7242c510c29a67`.
 
 | Entry | Relied on for | Reference |
 |---|---|---|
-| Architecture instructions | Machine-assisted work (verified) | [AGENTS.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/AGENTS.md) |
-| Development protocol | Method and acceptance gates (verified) | [CONTRIBUTING.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/CONTRIBUTING.md) |
-| Rich Text design | Approved behaviour behind `CONTRACT.md` (verified) | [stateless-library-record.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/docs/libraries/rich-text/stateless-library-record.md) |
-| Rich Text descriptor | Interface identifiers (verified) | [artefact.json](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/docs/libraries/rich-text/artefact.json) |
-| ADR-0008 | Compatibility and versioning (unverified) | [ADR-0008-independent-layer-delivery.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/docs/decisions/ADR-0008-independent-layer-delivery.md) |
-| ADR-0010 | Documentation rules (verified) | [ADR-0010-documentation-style.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/docs/decisions/ADR-0010-documentation-style.md) |
-| ADR-0011 | The format, profiles and safe tree (verified) | [ADR-0011-content-rich-text-help-and-internationalisation.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/docs/decisions/ADR-0011-content-rich-text-help-and-internationalisation.md) |
-| ADR-0012 | Contract structure and dependencies (unverified) | [ADR-0012-trivial-composition.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/docs/decisions/ADR-0012-trivial-composition.md) |
-| ADR-0013 | Toolchain (verified) | [ADR-0013-development-toolchain-baseline.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/docs/decisions/ADR-0013-development-toolchain-baseline.md) |
-| ADR-0019 | Framework independence (unverified) | [ADR-0019-framework-independent-software-architecture.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/docs/decisions/ADR-0019-framework-independent-software-architecture.md) |
-| Common Engineering Standard | Source directories and test specification (verified) | [engineering-standard.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/docs/standards/engineering-standard.md) |
-| TypeScript Package Standard | Exports and dependencies (verified) | [typescript-package-standard.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/docs/standards/typescript-package-standard.md) |
-| Capability Standard | Root documents and declarations (verified) | [capability-standard.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/docs/standards/capability-standard.md) |
-| Security Standard | Hostile input and disclosure (unverified) | [security-standard.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/docs/standards/security-standard.md) |
-| Privacy Standard | No stored or disclosed content (unverified) | [privacy-standard.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/docs/standards/privacy-standard.md) |
-| Declaration schemas | Capability, infrastructure and toolchain declarations (verified) | [README.md](https://github.com/nuxt-layers/architecture/blob/b939d6f8f441caa3dd1a955692a0e3c787e80ec5/schemas/README.md) |
+| Architecture instructions | Machine-assisted work (verified) | [AGENTS.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/AGENTS.md) |
+| Development protocol | Method and acceptance gates (verified) | [CONTRIBUTING.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/CONTRIBUTING.md) |
+| Rich Text design | Approved behaviour behind `CONTRACT.md` (verified) | [stateless-library-record.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/docs/libraries/rich-text/stateless-library-record.md) |
+| Rich Text descriptor | Interface identifiers (verified) | [artefact.json](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/docs/libraries/rich-text/artefact.json) |
+| ADR-0008 | Compatibility and versioning (unverified) | [ADR-0008-independent-layer-delivery.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/docs/decisions/ADR-0008-independent-layer-delivery.md) |
+| ADR-0010 | Documentation rules (verified) | [ADR-0010-documentation-style.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/docs/decisions/ADR-0010-documentation-style.md) |
+| ADR-0011 | The format, profiles and safe tree (verified) | [ADR-0011-content-rich-text-help-and-internationalisation.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/docs/decisions/ADR-0011-content-rich-text-help-and-internationalisation.md) |
+| ADR-0012 | Contract structure and dependencies (unverified) | [ADR-0012-trivial-composition.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/docs/decisions/ADR-0012-trivial-composition.md) |
+| ADR-0013 | Toolchain (verified) | [ADR-0013-development-toolchain-baseline.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/docs/decisions/ADR-0013-development-toolchain-baseline.md) |
+| ADR-0019 | Framework independence (unverified) | [ADR-0019-framework-independent-software-architecture.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/docs/decisions/ADR-0019-framework-independent-software-architecture.md) |
+| Common Engineering Standard | Source directories and test specification (verified) | [engineering-standard.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/docs/standards/engineering-standard.md) |
+| TypeScript Package Standard | Exports and dependencies (verified) | [typescript-package-standard.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/docs/standards/typescript-package-standard.md) |
+| Capability Standard | Root documents and declarations (verified) | [capability-standard.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/docs/standards/capability-standard.md) |
+| Security Standard | Hostile input and disclosure (unverified) | [security-standard.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/docs/standards/security-standard.md) |
+| Privacy Standard | No stored or disclosed content (unverified) | [privacy-standard.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/docs/standards/privacy-standard.md) |
+| Declaration schemas | Capability, infrastructure and toolchain declarations (verified) | [README.md](https://github.com/nuxt-layers/architecture/blob/e79ec7691fe5b85c41710e80da7242c510c29a67/schemas/README.md) |
 
 ## Shared repository resources
 
